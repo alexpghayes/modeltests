@@ -1,5 +1,7 @@
 # modeltests (development version)
 
+* Allow `block` and `level` columns in tidy output from multilevel `lavaan` models.
+
 # modeltests 0.1.8
 
 * Add additional allowed column names for compatibility with `cSEM` package

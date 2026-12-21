@@ -7,6 +7,7 @@ atmean: Marginal effects were calculated as either partial effects for the mean 
   (TRUE), or as mean partial effects (FALSE).
 autocorrelation: Autocorrelation.
 bias: Bias of the statistic.
+block: Parameter block in a multigroup or multilevel lavaan model.
 ci.width: Expected width of confidence interval.
 class: The class under consideration.
 cluster: A factor describing the cluster from 1:k.
@@ -50,6 +51,7 @@ kendall_score: Kendall score.
 lag: Lag values.
 lambda: Value of penalty parameter lambda.
 letters: Compact letter display denoting all pair-wise comparisons.
+level: Level in a multilevel lavaan model (for example, 1 for within-cluster and 2 for between-cluster).
 lhs: Left hand side.
 logLik: Log-likelihood at the fitted value of the parameters.
 mcmc.error: The MCMC error.

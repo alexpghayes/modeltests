@@ -35,5 +35,5 @@ Tests when \code{strict = TRUE}:
 }
 }
 \seealso{
-\code{\link[testthat:logical-expectations]{testthat::expect_true()}}
+\code{\link[testthat:expect_true]{testthat::expect_true()}}
 }

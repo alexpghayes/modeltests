@@ -53,12 +53,14 @@ acceptable_augment_colnames.poLCA <- function(object, passed_data) {
 #'   return row numbers, returns `TRUE`.
 #' @export
 has_rownames <- function(df) {
-  if (tibble::is_tibble(df))
+  if (tibble::is_tibble(df)) {
     return(FALSE)
+  }
   any(rownames(df) != as.character(1:nrow(df)))
 }
 
 #' @noRd
+#' @export
 all.equal.tbl_df <- function(target, current, ...) {
   df_target <- as.data.frame(target)
   df_current <- as.data.frame(current)

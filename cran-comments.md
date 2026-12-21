@@ -1,3 +1,3 @@
 ## modeltests
 
-Minor patch release for compatibility with cSEM package
+Minor patch release for compatibility with lavaan package

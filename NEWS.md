@@ -1,5 +1,6 @@
 # modeltests (development version)
 
+* Fix error in `check_arguments()` for methods with a namespace, such as `broom:::tidy.lm`.
 * Allow `block` and `level` columns in tidy output from multilevel `lavaan` models.
 
 # modeltests 0.1.8

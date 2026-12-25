@@ -91,3 +91,15 @@ test_that("strict = TRUE", {
     check_arguments(augment_correct, strict = TRUE)
   })
 })
+
+test_that("methods with a namespace", {
+  expect_silent(check_arguments(generics::tidy))
+
+  expect_error(
+    check_arguments(generics:::augment),
+    "Augment methods must have a `data` argument."
+  )
+
+  tidiers <- list(tidy_correct = tidy_correct)
+  expect_silent(check_arguments(tidiers$tidy_correct))
+})

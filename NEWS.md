@@ -1,6 +1,7 @@
 # modeltests (development version)
 
 * Allow `block` and `level` columns in tidy output from multilevel `lavaan` models.
+* Accept all columns of the passed data in augment checks for `poLCA` models.
 
 # modeltests 0.1.8
 

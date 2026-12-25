@@ -40,7 +40,7 @@ acceptable_augment_colnames.default <- function(object, passed_data) {
 
 #' @export
 acceptable_augment_colnames.poLCA <- function(object, passed_data) {
-  c(colnames(object$x), colnames(object$y))
+  c(colnames(object$x), colnames(object$y), colnames(passed_data))
 }
 
 #' Check whether or not a data-frame-like object has rownames

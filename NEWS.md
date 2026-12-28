@@ -2,6 +2,7 @@
 
 * Fix error in `check_arguments()` for methods with a namespace, such as `broom:::tidy.lm`.
 * Allow `block` and `level` columns in tidy output from multilevel `lavaan` models.
+* Accept all columns of the passed data in augment checks for `poLCA` models.
 
 # modeltests 0.1.8
 

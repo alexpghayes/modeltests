@@ -49,3 +49,14 @@ test_that("strict = TRUE", {
     "A `.rownames` column must be present in augmented data when input"
   )
 })
+
+test_that("poLCA: columns of the passed data are accepted", {
+  data <- data.frame(item = c(1, 2, 1), id = 1:3)
+  model <- structure(
+    list(x = data.frame(X.Intercept. = c(1, 1, 1)), y = data["item"]),
+    class = "poLCA"
+  )
+  au <- as_tibble(cbind(data, .class = 1L, .probability = 0.9))
+
+  expect_silent(check_single_augment_output(au, data, model = model))
+})

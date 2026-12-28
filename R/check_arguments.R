@@ -28,7 +28,8 @@ check_arguments <- function(tidy_method, strict = TRUE) {
 
   arglist <- as.list(formals(tidy_method))
   args <- names(arglist)
-  func_name <- as.character(substitute(tidy_method))
+  # `pkg::fun` becomes c("::", "pkg", "fun")
+  func_name <- tail(as.character(substitute(tidy_method)), 1)
 
   # functions might be: tidy.irlba *or* tidy_irlba for list tidiers
   prefix <- gsub("[\\.|_].*","", func_name)

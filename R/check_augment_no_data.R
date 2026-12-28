@@ -32,13 +32,19 @@ check_augment_no_data <- function(aug, model, passed_data, strict = TRUE) {
   au <- safe_aug(model)
 
   if (is.null(au)) {
+    expected_error <- if ("newdata" %in% names(formals(aug))) {
+      "Must specify either `data` or `newdata` argument."
+    } else {
+      "Must specify `data` argument."
+    }
+
     expect_error(
       aug(model),
-      "Must specify either `data` or `newdata` argument.",
+      expected_error,
       info = paste0(
         "\n\n\nAugment failed but did not give an informative error message.\n",
         "Please use the following error message:\n",
-        "  Must specify either `data` or `newdata` argument."
+        "  ", expected_error
       )
     )
   } else {
